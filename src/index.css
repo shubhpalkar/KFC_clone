@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+
+body {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.titleName {
+  @apply text-5xl p-2 font-serif;
+}
+
+.addButton {
+    @apply rounded-2xl py-2 px-5 ml-3 text-amber-50 ;
+}
+
+.clickable {
+  @apply cursor-pointer transition-transform duration-150 active:scale-95;
+}
+
+
